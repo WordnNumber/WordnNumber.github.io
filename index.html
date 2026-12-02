@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dark Rectangle</title>
+<meta name="description" content="Dark Rectangle makes small, handcrafted games for Android.">
+<link rel="icon" href="logo.jpg">
+<style>
+  :root { --bg: #05070d; --fg: #e9e4d8; --dim: #8f96a8; --glow: #ffe6b0; --card: #0d1220; --line: #1c2438; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: radial-gradient(ellipse at 50% 0%, #142245 0%, var(--bg) 60%) fixed, var(--bg);
+         color: var(--fg); font: 17px/1.6 Georgia, "Times New Roman", serif; min-height: 100vh; }
+  main { max-width: 720px; margin: 0 auto; padding: 64px 20px 48px; }
+  header { text-align: center; margin-bottom: 56px; }
+  header img { width: 128px; height: 128px; border-radius: 24px; box-shadow: 0 0 60px rgba(80,120,220,.25); }
+  h1 { margin: 20px 0 4px; font-size: 40px; letter-spacing: .04em; font-weight: normal; }
+  header p { margin: 0; color: var(--dim); }
+  h2 { font-size: 14px; letter-spacing: .2em; text-transform: uppercase; color: var(--dim); font-weight: normal;
+       border-bottom: 1px solid var(--line); padding-bottom: 8px; }
+  .game { display: flex; gap: 20px; align-items: center; background: var(--card); border: 1px solid var(--line);
+          border-radius: 18px; padding: 18px; }
+  .game img { width: 96px; height: 96px; border-radius: 20px; flex: none; }
+  .game h3 { margin: 0; font-size: 24px; font-weight: normal; }
+  .game p { margin: 4px 0 10px; color: var(--dim); }
+  a { color: var(--glow); }
+  footer { margin-top: 64px; text-align: center; color: var(--dim); font-size: 14px; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <img src="logo.jpg" alt="Dark Rectangle logo">
+    <h1>Dark Rectangle</h1>
+    <p>Small, handcrafted games for Android.</p>
+  </header>
+
+  <h2>Games</h2>
+  <div class="game">
+    <img src="katar.jpg" alt="Katar icon">
+    <div>
+      <h3>Katar</h3>
+      <p>A game of three in a line. Squares against circles on a wooden board. Play a friend on the same phone, or the computer.</p>
+      <a href="https://play.google.com/store/apps/details?id=com.darkrectangle.katar">Get it on Google Play</a>
+    </div>
+  </div>
+
+  <footer>&copy; 2026 Dark Rectangle</footer>
+</main>
+</body>
+</html>
